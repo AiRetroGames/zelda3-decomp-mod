@@ -4,7 +4,7 @@ A Link to the Past on PC (the [snesrev/zelda3](https://github.com/snesrev/zelda3
 
 ## Download (Windows)
 
-**[Download Zelda 3 Decomp Mod](https://github.com/AiRetroGames/zelda3-decomp-mod/releases/latest/download/Zelda-3-Decomp-Mod.exe)** - one file.
+**[Download Zelda 3 Decomp Mod](https://github.com/AiRetroGames/zelda3-decomp-mod/raw/main/download/Zelda-3-Decomp-Mod.exe)** - one file.
 
 1. Double-click it. (Windows may say "Windows protected your PC": press **More info**, then **Run anyway**.)
 2. Pick where the game goes and press **Install here**. You get a **Zelda 3 Decomp Mod** shortcut on your Desktop.
