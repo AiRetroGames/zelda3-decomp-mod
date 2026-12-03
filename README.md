@@ -25,6 +25,7 @@ All off unless you turn them on:
 - A Runs tab that shows every split's best, average and last time, and where you can save the most time
 - Rewind (hold Backspace), a ghost of your best run, screen layouts with a map and a big tracker (F11)
 - Record gameplay (F12), your own title logo, monitor choice
+- Link's look: pick any of 343 community Link sprites right in the launcher (downloaded from github.com/snesrev/sprites-gfx when you pick one)
 - Plus the port's own extras: widescreen, item switching with L/R, MSU music and more
 
 ## Credits and licenses
