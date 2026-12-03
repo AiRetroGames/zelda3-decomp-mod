@@ -21,12 +21,12 @@ All off unless you turn them on:
 - Zelda II levels and experience, P-bags, damage numbers, Mad Batter +1 Magic
 - Starting gear, more hearts, experience per enemy
 - Race timer with splits, Master Sword Time Run, personal bests
-- Randomizer (its own tab): type or roll a seed and every chest is shuffled, always beatable without glitches; presets, a surprise character from 343 community sprites, rolled starting gear, spoilers if you want them; the tracker shows the checks left in each dungeon and area
+- Randomizer (its own tab): type or roll a seed and every chest is shuffled, always beatable without glitches; add gifts from people, tablets, heart pieces and boss hearts (40 more checks) and keys anywhere; presets, rolled starting gear, spoilers and a spoiler log file if you want them; the tracker shows the checks left in each dungeon and area, and the keys you hold
 - Custom speedruns: build your own split list (story moments, pendants, crystals, dungeons, items), each split with its character or boss picture
 - A Runs tab that shows every split's best, average and last time, and where you can save the most time
 - Rewind (hold Backspace), a ghost of your best run, screen layouts with a map and a big tracker (F11)
 - Record gameplay (F12), your own title logo, monitor choice
-- Link's look: pick any of 343 community Link sprites right in the launcher (downloaded from github.com/snesrev/sprites-gfx when you pick one)
+- Play as (its own tab): classic Link, any of 343 community characters (downloaded from github.com/snesrev/sprites-gfx when you pick one), or Surprise me for a random one, in any game
 - Plus the port's own extras: widescreen, item switching with L/R, MSU music and more
 
 ## Credits and licenses
