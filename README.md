@@ -10,7 +10,7 @@ A Link to the Past on PC (the [snesrev/zelda3](https://github.com/snesrev/zelda3
 2. Pick where the game goes and press **Install here**. You get an **A Link to the Past (PC)** shortcut on your Desktop.
 3. Pick your options and press **PLAY**. The first time, the game asks for **your own** US copy of A Link to the Past (`.sfc` or `.smc`) and makes the game files from it.
 
-Running a newer download later updates your game and keeps your settings, saves, personal bests and ghosts.
+Updates: press **Check for updates** in the launcher (it also checks by itself) and then **Update now**. Your settings, saves, personal bests, ghosts and run history stay. (Versions before 2026.12.03-6be2a70 have no Update button: download this file once more and run it.)
 
 **No game is included.** This download has no ROM and no game graphics, music or text. You bring your own copy.
 
@@ -21,6 +21,8 @@ All off unless you turn them on:
 - Zelda II levels and experience, P-bags, damage numbers, Mad Batter +1 Magic
 - Starting gear, more hearts, experience per enemy
 - Race timer with splits, Master Sword Time Run, personal bests
+- Custom speedruns: build your own split list (story moments, pendants, crystals, dungeons, items), each split with its character or boss picture
+- A Runs tab that shows every split's best, average and last time, and where you can save the most time
 - Rewind (hold Backspace), a ghost of your best run, screen layouts with a map and a big tracker (F11)
 - Record gameplay (F12), your own title logo, monitor choice
 - Plus the port's own extras: widescreen, item switching with L/R, MSU music and more
