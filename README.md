@@ -21,7 +21,7 @@ All off unless you turn them on:
 - Zelda II levels and experience, P-bags, damage numbers, Mad Batter +1 Magic
 - Starting gear, more hearts, experience per enemy
 - Race timer with splits, Master Sword Time Run, personal bests
-- Randomizer: type or roll a seed code and every chest is shuffled, always beatable without glitches; the tracker shows the checks left in each dungeon and area
+- Randomizer (its own tab): type or roll a seed and every chest is shuffled, always beatable without glitches; presets, a surprise character from 343 community sprites, rolled starting gear, spoilers if you want them; the tracker shows the checks left in each dungeon and area
 - Custom speedruns: build your own split list (story moments, pendants, crystals, dungeons, items), each split with its character or boss picture
 - A Runs tab that shows every split's best, average and last time, and where you can save the most time
 - Rewind (hold Backspace), a ghost of your best run, screen layouts with a map and a big tracker (F11)
