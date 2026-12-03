@@ -21,6 +21,7 @@ All off unless you turn them on:
 - Zelda II levels and experience, P-bags, damage numbers, Mad Batter +1 Magic
 - Starting gear, more hearts, experience per enemy
 - Race timer with splits, Master Sword Time Run, personal bests
+- Randomizer: type or roll a seed code and every chest is shuffled, always beatable without glitches; the tracker shows the checks left in each dungeon and area
 - Custom speedruns: build your own split list (story moments, pendants, crystals, dungeons, items), each split with its character or boss picture
 - A Runs tab that shows every split's best, average and last time, and where you can save the most time
 - Rewind (hold Backspace), a ghost of your best run, screen layouts with a map and a big tracker (F11)
@@ -31,5 +32,6 @@ All off unless you turn them on:
 ## Credits and licenses
 
 - zelda3 by snesrev and contributors (MIT) - `LICENSE-zelda3.txt`
+- Randomizer logic from ALttPR by sporchia (MIT) - `LICENSE-ALttPR-randomizer-logic.txt`
 - SDL2 (zlib), Dear ImGui (MIT), stb (public domain), Python (PSF), Lato and Cinzel Decorative fonts (SIL OFL) - license files come with the game
 - RomToolKit mods and the ALttP PC launcher by RomToolKit
